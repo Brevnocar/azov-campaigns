@@ -82,7 +82,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-5 border-t border-line/70 pt-6 text-[10px] uppercase tracking-[0.16em] text-dim sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 · Азовские походы Петра I · учебный проект</p>
+          <p>© 2026 · Азовские походы Петра I · Учебный проект · 8В · Демидов Иван</p>
           <div className="flex items-center gap-6">
             <p>Исторические изображения — общественное достояние / CC BY-SA</p>
             <button
