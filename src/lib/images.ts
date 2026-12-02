@@ -1,0 +1,298 @@
+export type ImageAsset = {
+  id: string
+  src: string
+  srcSet?: string
+  width: number
+  height: number
+  alt: string
+  title: string
+  author: string
+  date: string
+  license: string
+  page: string
+  note?: string
+  landscape?: boolean
+}
+
+type Meta = Omit<ImageAsset, 'src' | 'srcSet' | 'width' | 'height'>
+
+const ASSET_BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
+
+function asset(base: string, widths: number[], ratio: number, meta: Meta): ImageAsset {
+  const largest = widths[widths.length - 1]
+  return {
+    ...meta,
+    src: `${ASSET_BASE}/images/${base}-${largest}.webp`,
+    srcSet: widths.map((w) => `${ASSET_BASE}/images/${base}-${w}.webp ${w}w`).join(', '),
+    width: Math.round(1000 * ratio),
+    height: 1000,
+  }
+}
+
+const commons = (file: string) => `https://commons.wikimedia.org/wiki/File:${file}`
+
+export const IMAGES = {
+  heroCapture: asset('capture-of-azov', [900, 1400, 2200], 5649 / 3646, {
+    id: 'hero-capture',
+    alt: 'Гравюра: русские корабли и галеры стоят на Дону у стен Азова в 1696 году',
+    title: 'Взятие Азова. Корабль «Апостол Пётр» и галеры Азовского флота',
+    author: 'Адриан Схонебек',
+    date: '1700',
+    license: 'Общественное достояние',
+    page: commons('Capture_of_Azov.jpg'),
+    note: 'Гравюра воспроизведена в «Военной энциклопедии» И. Д. Сытина (1911–1915).',
+    landscape: true,
+  }),
+  peter: asset('peter-i-kneller', [900, 1600], 1500 / 2500, {
+    id: 'peter-kneller',
+    alt: 'Парадный портрет Петра I в доспехах работы Годфри Неллера',
+    title: 'Пётр I, царь России',
+    author: 'Годфри Неллер',
+    date: '1698',
+    license: 'Общественное достояние',
+    page: commons('Peter_I_by_Kneller.jpg'),
+    note: 'Портрет был подарен Петром I королю Англии Вильгельму III. Royal Collection.',
+  }),
+  azovView: asset('azov-schoonebeek-1699', [900, 1600], 1600 / 1301, {
+    id: 'azov-view',
+    alt: 'Гравюра Адриана Схонебека: Пётр I верхом перед Азовом, на реке — русские суда',
+    title: 'Взятие Азова',
+    author: 'Адриан Схонебек',
+    date: '1699',
+    license: 'Общественное достояние',
+    page: commons('Azov.jpg'),
+    note: 'Пётр I изображён на коне в окружении войска; на Дону — галеры и корабли Азовского флота.',
+    landscape: true,
+  }),
+  plan: asset('plan-azov-1695-1696', [700, 1100, 1800], 1800 / 1741, {
+    id: 'plan',
+    alt: 'План осады и взятия Азова в 1695 и 1696 годах',
+    title: 'План осады и покорения Азова в 1695 и 1696 годах',
+    author: 'А. А. Ильин',
+    date: 'до 1917',
+    license: 'Общественное достояние',
+    page: commons('План_осады_и_покорения_Азова_русской_армией_в_1695_и_1696_гг.jpg'),
+    note: 'Показаны лагеря Гордона, Головина и Лефорта, траншеи 1695 и 1696 годов.',
+  }),
+  montalegre: asset('montalegre-capture-azov-1696', [900, 1600], 1600 / 1308, {
+    id: 'montalegre',
+    alt: 'Панорамная гравюра осады Азова 1696 года: крепость, флот и русский лагерь',
+    title: 'Осада и взятие крепости Азов в 1696 году',
+    author: 'Монталегре',
+    date: 'около 1700',
+    license: 'Общественное достояние',
+    page: commons('Взятие_крепости_Азов_(в_1696)._Грав.Монталегре,_кон.XVIIв._ГИ_e1t.jpg'),
+    note: 'Государственный исторический музей.',
+    landscape: true,
+  }),
+  galley: asset('sytin-azov-fleet', [700, 1200], 1600 / 1318, {
+    id: 'sytin-galley',
+    alt: 'Рисунок галеры 1696 года из «Военной энциклопедии» Сытина',
+    title: 'Галера 1696 года',
+    author: '«Военная энциклопедия» И. Д. Сытина',
+    date: '1911–1915',
+    license: 'Общественное достояние',
+    page: commons('Иллюстрация_к_статье_«Азовский_флот»_№_1._Военная_энциклопедия_Сытина._Том_1_(СПб.,_1911—1915).jpg'),
+    note: 'Галеры были основой Азовского флота в 1696 году.',
+  }),
+  krekshin: asset('krekshin-capture-azov', [800, 1200], 1400 / 2049, {
+    id: 'krekshin',
+    alt: 'Миниатюра XVIII века: взятие Азовской крепости русскими войсками',
+    title: 'Взятие Азовской крепости',
+    author: 'П. Н. Крекшин, рукопись «История Петра I»',
+    date: 'XVIII век',
+    license: 'Общественное достояние',
+    page: commons('History_of_Peter_I_(Krekshin)_-_Capture_of_Azov.jpg'),
+    note: 'В миниатюру включена сцена выдачи турками голландца Якова Янсена.',
+  }),
+  ship: asset('ship-krepost', [700, 1200], 1500 / 1362, {
+    id: 'ship-krepost',
+    alt: 'Исторический рисунок корабля «Крепость» с тремя мачтами',
+    title: 'Корабль «Крепость»',
+    author: 'неизвестный художник',
+    date: 'начало XVIII века',
+    license: 'Общественное достояние',
+    page: commons('Корабль_«Крепость».jpg'),
+    note: 'Рисунок из «Военной энциклопедии» И. Д. Сытина.',
+  }),
+  korb: asset('azov-fleet-korb-1700', [900], 900 / 730, {
+    id: 'korb',
+    alt: 'Гравюра 1700 года: русские корабли и гребные суда на Азовском море',
+    title: 'Русский флот под Азовом',
+    author: 'Иоганн Георг Корб',
+    date: '1700',
+    license: 'Общественное достояние',
+    page: commons('Azov_Navy.png'),
+    note: 'Гравюра из книги «Diarium Itineris in Moscoviam».',
+    landscape: true,
+  }),
+  mapSouth: asset('map-south-russia-mengden-1699', [1000, 1600], 1800 / 2127, {
+    id: 'map-south',
+    alt: 'Карта Юга России 1699 года с Азовом и Азовским морем',
+    title: 'Карта Юга России',
+    author: 'Георг фон Менгден',
+    date: '1699',
+    license: 'Общественное достояние',
+    page: commons('Карта_Юга_России_Георга_фон_Менгдена_1699_года.jpg'),
+    note: 'Составлена после взятия Азова; показывает новые границы и укрепления.',
+  }),
+  mapUkraine: asset('map-ukraine-brius-1696', [800, 1200], 1400 / 2052, {
+    id: 'map-ukraine',
+    alt: 'Карта части России, составленная после Азовского похода 1696 года',
+    title: 'Карта части России после Азовского похода',
+    author: 'Я. В. Брюс, Г. фон Менгден',
+    date: '1696',
+    license: 'Общественное достояние',
+    page: commons('A_map_of_Ukraine_by_Mengden_and_Brius,_1696.jpg'),
+    note: 'На карте отмечены Азов, Дон и путь русских войск.',
+  }),
+  lefort: asset('lefort-portrait', [700, 1000], 1200 / 1472, {
+    id: 'lefort',
+    alt: 'Портрет Франца Лефорта в доспехах',
+    title: 'Франц Яковлевич Лефорт',
+    author: 'Рудольф Жуковский',
+    date: '1845',
+    license: 'Общественное достояние',
+    page: commons('Portrait_of_Franz_Lefort.jpg'),
+    note: 'Государственный Эрмитаж.',
+  }),
+  shein: asset('shein-portrait', [700, 1000], 1000 / 1370, {
+    id: 'shein',
+    alt: 'Портрет боярина Алексея Семёновича Шеина',
+    title: 'Алексей Семёнович Шеин',
+    author: 'неизвестный художник',
+    date: 'XVII век',
+    license: 'Общественное достояние',
+    page: commons('Aleksei_Shein.png'),
+  }),
+  gordon: asset('gordon-portrait', [501], 501 / 840, {
+    id: 'gordon',
+    alt: 'Портрет генерала Патрика Гордона',
+    title: 'Патрик Иванович Гордон',
+    author: 'Г. А. Афанасьев',
+    date: '1821–1824',
+    license: 'Общественное достояние',
+    page: commons('Patrick_Gordon.jpg'),
+  }),
+  voronezh: asset('voronezh-1700', [1000, 1600], 1600 / 1058, {
+    id: 'voronezh',
+    alt: 'Панорама Воронежа на рубеже XVIII века',
+    title: 'Воронеж на рубеже XVIII века',
+    author: 'неизвестный художник',
+    date: 'начало XVIII века',
+    license: 'Общественное достояние',
+    page: commons('Voronezhold.jpg'),
+    note: 'Здесь, на реке Воронеж, зимой 1695/96 года строился Азовский флот.',
+    landscape: true,
+  }),
+  fortress: asset('azov-fortress-wall', [1000, 1600], 1800 / 1013, {
+    id: 'fortress',
+    alt: 'Земляные валы и деревянные башни Азовской крепости, современный вид',
+    title: 'Земляные валы Азовской крепости',
+    author: 'Altes',
+    date: '2017',
+    license: 'CC BY-SA 4.0',
+    page: commons('Azov_Fortress_wall_(1).jpg'),
+    note: 'Современный вид сохранившихся укреплений. Фотография, не историческая реконструкция.',
+    landscape: true,
+  }),
+  gate: asset('azov-alexeyevsky-gate', [800, 1200], 1600 / 1200, {
+    id: 'gate',
+    alt: 'Алексеевские ворота Азовской крепости, современная фотография',
+    title: 'Алексеевские ворота Азовской крепости',
+    author: 'Traveller2013',
+    date: '2013',
+    license: 'CC BY-SA 3.0',
+    page: commons('Azov_Alexeyevsky_Gate_2.JPG'),
+    note: 'Современная фотография.',
+    landscape: true,
+  }),
+  medal: asset('medal-capture-azov-1696', [900, 1400], 1600 / 790, {
+    id: 'medal',
+    alt: 'Гравюра XIX века с изображением медали на взятие Азова',
+    title: 'Медаль на взятие Азова',
+    author: 'неизвестный гравёр',
+    date: 'XIX век (гравюра)',
+    license: 'Общественное достояние',
+    page: commons('Медаль_на_взятие_Азова_в_1696_г.,_аверс_и_реверс_(грав.XIXв)_ГИ_e1ab.jpg'),
+    note: 'Аверс и реверс медали 1696 года. Государственный исторический музей.',
+    landscape: true,
+  }),
+  mitrophan: asset('mitrophan-voronezh-fleet', [528], 528 / 700, {
+    id: 'mitrophan',
+    alt: 'Картина: епископ Митрофан Воронежский жертвует Петру I средства на строительство флота',
+    title: 'Святитель Митрофан благословляет Петра I на строительство флота',
+    author: 'М. И. Теребенёв',
+    date: '1857',
+    license: 'Общественное достояние',
+    page: commons('Bishop_Mitrophan_of_Voronezh_donating_to_Peter_I_for_the_Azov_fleet_construction_on_1696.jpg'),
+  }),
+  sophia: asset('sophia-alekseyevna', [700, 1000], 1200 / 1495, {
+    id: 'sophia',
+    alt: 'Портрет царевны Софьи Алексеевны в царском облачении',
+    title: 'Царевна Софья Алексеевна',
+    author: 'Школа Оружейной палаты',
+    date: '1680-е',
+    license: 'Общественное достояние',
+    page: commons('Sophia_Alekseyevna_(17th_c.,_GIM)_.jpg'),
+    note: 'Государственный исторический музей.',
+  }),
+  golitsyn: asset('golitsyn-portrait', [455], 455 / 567, {
+    id: 'golitsyn',
+    alt: 'Портрет князя Василия Васильевича Голицына',
+    title: 'Василий Васильевич Голицын',
+    author: 'неизвестный художник',
+    date: 'до 1714',
+    license: 'Общественное достояние',
+    page: commons('Golytsin_GIM.jpg'),
+    note: 'Государственный исторический музей.',
+  }),
+  kerPorter: asset('ker-porter-capture-azov-1696', [500], 500 / 600, {
+    id: 'ker-porter',
+    alt: 'Романтизированная картина XIX века: Пётр I в лодке во время взятия Азова',
+    title: 'Взятие Азова',
+    author: 'Роберт Кер Портер',
+    date: 'до 1842',
+    license: 'Общественное достояние',
+    page: commons('Capture_of_Azov_1696.png'),
+    note: 'Художественная интерпретация XIX века, а не документальное свидетельство.',
+  }),
+  golovin: asset('golovin-portrait', [700, 1082], 1082 / 1476, {
+    id: 'golovin',
+    alt: 'Гравюра 1706 года с портретом графа Фёдора Алексеевича Головина',
+    title: 'Фёдор Алексеевич Головин',
+    author: 'Петер Шенк',
+    date: '1706',
+    license: 'Общественное достояние',
+    page: commons('Портрет_графа_Федора_Алексеевича_Головина._грав.Шенк_Петер_1706.jpg'),
+  }),
+  sheremetev: asset('sheremetev-portrait', [700, 1022], 1022 / 1317, {
+    id: 'sheremetev',
+    alt: 'Портрет Бориса Петровича Шереметева',
+    title: 'Борис Петрович Шереметев',
+    author: 'К. Я. Заворуев (по образцу XVIII в.)',
+    date: '1836',
+    license: 'Общественное достояние',
+    page: commons('Boris_Petrovich_Sheremetev_-_parsuna.jpg'),
+  }),
+  apraksin: asset('apraksin-portrait', [627], 627 / 800, {
+    id: 'apraksin',
+    alt: 'Портрет Фёдора Матвеевича Апраксина',
+    title: 'Фёдор Матвеевич Апраксин',
+    author: 'неизвестный художник',
+    date: 'XVIII век',
+    license: 'Общественное достояние',
+    page: commons('Portrait_of_Count_Fyodor_Matveyevich_Apraksin.jpg'),
+  }),
+  mazepa: asset('mazepa-portrait', [708], 708 / 1022, {
+    id: 'mazepa',
+    alt: 'Портрет гетмана Ивана Мазепы',
+    title: 'Иван Степанович Мазепа',
+    author: 'П. Д. де ла Флиз',
+    date: '1848',
+    license: 'Общественное достояние',
+    page: commons('Hetman_Ivan_Mazepa_1690.jpg'),
+  }),
+} satisfies Record<string, ImageAsset>
+
+export type ImageKey = keyof typeof IMAGES

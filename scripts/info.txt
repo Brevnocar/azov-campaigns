@@ -1,0 +1,266 @@
+﻿
+=== File:Peter I by Kneller.jpg
+size: 1350x2250 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/9/9b/Peter_I_by_Kneller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/9/9b/Peter_I_by_Kneller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Godfrey Kneller
+date: Signed and dated 1698
+license: Public domain
+object: Peter the Great, Tsar of Russia (1672-1725) title QS:P1476,en:"Peter the Great, Tsar of Russia (1672-1725) " label QS:Len,"Peter the Great, Tsar of Russia (1672-1725) " label QS:Lpl,"Piotr Wielki, Car Rosji (1672тАУ1725)" label QS:Lnl,"Portret van tsaar Peter de Grote van Rusland (1672-1725)"
+description: Portrait of Russian Tsar Peter I the Great by Godfrey Kneller (1698). This portrait was Peter's gift to King of England William III. It was painted in 1698 when, between 11 January and 21 April, Peter the Great was in London visiting William III. This was part of his famous "Grand Embassy" of 1697-8 a diplomatic mission which turned into a fact-finding tour of the more advanced countries of Wester
+credit: www.royalcollection.org.uk/collection/405645/peter-the-great-tsar-of-russia-1672-1725
+
+=== File:Azov.jpg
+size: 1476x1200 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/9/9d/Azov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/9/9d/Azov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Adriaan Schoonebeek
+date: 1699
+license: Public domain
+object: Azov
+description: Adriaan Schoonebeek. Taking of Azov (1699).
+credit: https://runivers.ru/gal/gallery-all.php?SECTION_ID=7093&amp;ELEMENT_ID=476694
+
+=== File:Capture of Azov 1696.png
+size: 500x600 | mime: image/png
+thumb: https://upload.wikimedia.org/wikipedia/commons/d/d1/Capture_of_Azov_1696.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/d/d1/Capture_of_Azov_1696.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Robert Ker Porter
+date: before 1842 date QS:P,+1842-00-00T00:00:00Z/7,P1326,+1842-00-00T00:00:00Z/9
+license: Public domain
+object: Capture of Azov 1696
+description: Capture of Azov 1696
+credit: http://www.beearty.com/index.cfm?event=catalogue.product&amp;productID=131118
+
+=== File:╨Ъ╨╛╤А╨░╨▒╨╗╤М ┬л╨Ъ╤А╨╡╨┐╨╛╤Б╤В╤М┬╗.jpg
+size: 2102x1909 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/1/1b/%D0%9A%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%C2%AB%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C%C2%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/1/1b/%D0%9A%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8C_%C2%AB%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C%C2%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Unknown author Unknown author
+date: 
+license: Public domain
+object: ╨Ъ╨╛╤А╨░╨▒╨╗╤М ┬л╨Ъ╤А╨╡╨┐╨╛╤Б╤В╤М┬╗
+description: ╨Ъ╨╛╤А╨░╨▒╨╗╤М "╨Ъ╤А╨╡╨┐╨╛╤Б╤В╤М". ╨Ф╨░╨╜╨╜╨╛╨╡ ╨╕╨╖╨╛╨▒╤А╨░╨╢╨╡╨╜╨╕╨╡ ╨▒╤Л╨╗╨╛ ╨╕╤Б╨┐╨╛╨╗╤М╨╖╨╛╨▓╨░╨╜╨╛╨╡ ┬л ╨Т╨╛╨╡╨╜╨╜╨╛╨╣ ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╨╕ ┬╗ ╨╕╨╖╨┤╨░╨╜╨╜╨╛╨╣ ╨║╨╜╨╕╨│╨╛╨╕╨╖╨┤╨░╤В╨╡╨╗╤М╤Б╨║╨╕╨╝ ╤В╨╛╨▓╨░╤А╨╕╤Й╨╡╤Б╤В╨▓╨╛╨╝ ╨Ш╨▓╨░╨╜╨░ ╨Ф╨╝╨╕╤В╤А╨╕╨╡╨▓╨╕╤З╨░ ╨б╤Л╤В╨╕╨╜╨░ ╨▓ ╤Б╤В╨░╤В╤М╨╡ ┬л ╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В ┬╗.
+credit: ╨Х╨╗╨░╨│╨╕╨╜ ╨б. ╨Ш. ╨Ш╤Б╤В╨╛╤А╨╕╤П ╤А╤Г╤Б╤Б╨║╨╛╨│╨╛ ╤Д╨╗╨╛╤В╨░. ╨Я╨╡╤А╨╕╨╛╨┤ ╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣. = ╨┐╨╡╤З╨░╤В╨░╨╡╤В╤Б╤П ╨┐╨╛ ╨║╤Б╨╡╤А╨╛╨║╨╛╨┐╨╕╨╕ ╨╕╨╖╨┤╨░╨╜╨╕╤П 1864 ╨│╨╛╨┤╨░. тАФ ╨Т╨╛╤А╨╛╨╜╨╡╨╢: ╨ж╨╡╨╜╤В╤А.-╨з╨╡╤А╨╜╨╛╨╖╤С╨╝. ╨║╨╜., 1997, ╤Б╤В╤А. . тАФ 533 ╤Б. тАФ ISBN 5-7458-0633-8
+
+=== File:Patrick Gordon.jpg
+size: 501x840 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/4/4d/Patrick_Gordon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/4/4d/Patrick_Gordon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: ╨У.╨Р. ╨Р╤Д╨╛╨╜╨░╤Б╤М╨╡╨▓
+date: between 1821 and 1824 date QS:P,+1821-00-00T00:00:00Z/8,P1319,+1821-00-00T00:00:00Z/9,P1326,+1824-00-00T00:00:00Z/9
+license: Public domain
+object: Patrick Gordon
+description: Patrick Gordon
+credit: http://dlib.rsl.ru/view.php?path=/rsl01002000000/rsl01002986000/rsl01002986610/rsl01002986610.pdf ╨б╨╛╨▒╤А╨░╨╜╨╕╨╡ ╨┐╨╛╤А╤В╤А╨╡╤В╨╛╨▓ ╤А╨╛╤Б╤Б╨╕╤П╨╜, ╨╖╨╜╨░╨╝╨╡╨╜╨╕╤В╤Л╤Е ╨┐╨╛ ╤Б╨▓╨╛╨╕╨╝ ╨┤╨╡╤П╨╜╨╕╤П╨╝ ╨▓╨╛╨╕╨╜╤Б╨║╨╕╨╝ ╨╕ ╨│╤А╨░╨╢╨┤╨░╨╜╤Б╨║╨╕╨╝, ╨┐╨╛ ╤Г╤З╨╡╨╜╨╛╤Б╤В╨╕, ╤Б╨╛╤З╨╕╨╜╨╡╨╜╨╕╤П
+
+=== File:Aleksei Shein.jpg
+size: 504x628 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/8/87/Aleksei_Shein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/8/87/Aleksei_Shein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: ╨У.╨Р. ╨Р╤Д╨╛╨╜╨░╤Б╤М╨╡╨▓
+date: between 1821 and 1824 date QS:P,+1821-00-00T00:00:00Z/8,P1319,+1821-00-00T00:00:00Z/9,P1326,+1824-00-00T00:00:00Z/9
+license: Public domain
+object: Aleksei Shein
+description: Aleksei Shein
+credit: http://dlib.rsl.ru/view.php?path=/rsl01002000000/rsl01002986000/rsl01002986610/rsl01002986610.pdf ╨б╨╛╨▒╤А╨░╨╜╨╕╨╡ ╨┐╨╛╤А╤В╤А╨╡╤В╨╛╨▓ ╤А╨╛╤Б╤Б╨╕╤П╨╜, ╨╖╨╜╨░╨╝╨╡╨╜╨╕╤В╤Л╤Е ╨┐╨╛ ╤Б╨▓╨╛╨╕╨╝ ╨┤╨╡╤П╨╜╨╕╤П╨╝ ╨▓╨╛╨╕╨╜╤Б╨║╨╕╨╝ ╨╕ ╨│╤А╨░╨╢╨┤╨░╨╜╤Б╨║╨╕╨╝, ╨┐╨╛ ╤Г╤З╨╡╨╜╨╛╤Б╤В╨╕, ╤Б╨╛╤З╨╕╨╜╨╡╨╜╨╕╤П
+
+=== File:Galera Principium 1696.jpg
+size: 500x356 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/3/39/Galera_Principium_1696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/3/39/Galera_Principium_1696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Post of Russia / ╨Я╨╛╤З╤В╨░ ╨а╨╛╤Б╤Б╨╕╨╕
+date: 2010-04-23
+license: Public domain
+object: Galera Principium 1696
+description: ╨У╨░╨╗╨╡╤А╨░ "╨Я╤А╨╕╨╜╤Ж╨╕╨┐╨╕╤Г╨╝", ╨╜╨░ ╨║╨╛╤В╨╛╤А╨╛╨╣ ╨▓ 1696 ╨│╨╛╨┤╤Г ╨▒╤Л╨╗ ╨┐╤А╨╕╨╜╤П╤В ╨г╨║╨░╨╖ ╨┐╨╛ ╨│╨░╨╗╨╡╤А╨░╨╝ - ╨┐╤А╨╛╤В╨╛╤В╨╕╨┐ ╨╝╨╛╤А╤Б╨║╨╛╨│╨╛ ╤Г╤Б╤В╨░╨▓╨░ ╨а╨╛╤Б╤Б╨╕╨╕
+credit: http://images.yandex.ru/yandsearch?rpt=simage&amp;img_url=img0.liveinternet.ru%2Fimages%2Fattach%2Fc%2F1%2F62%2F918%2F62918849_1282230308_11Galera_Principium_1696.jpg&amp;text=%D0%9F%D1%80%D0%B8%D0%BD
+
+=== File:Azov Navy.png
+size: 900x730 | mime: image/png
+thumb: https://upload.wikimedia.org/wikipedia/commons/c/c6/Azov_Navy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/c/c6/Azov_Navy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Unknown author Unknown author
+date: before 1700 date QS:P,+1700-00-00T00:00:00Z/7,P1326,+1700-00-00T00:00:00Z/9
+license: Public domain
+object: Azov Navy
+description: Azov Navy. Line engraving from Diarium Itineris in Moscovium by Johann Georg Korb, 1700.
+credit: http://fineartamerica.com/featured/russian-navy-c1700-granger.html
+
+=== File:╨Я╨╗╨░╨╜ ╨╛╤Б╨░╨┤╤Л ╨╕ ╨┐╨╛╨║╨╛╤А╨╡╨╜╨╕╤П ╨Р╨╖╨╛╨▓╨░ ╤А╤Г╤Б╤Б╨║╨╛╨╣ ╨░╤А╨╝╨╕╨╡╨╣ ╨▓ 1695 ╨╕ 1696 ╨│╨│.jpg
+size: 1489x1440 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/e/e6/%D0%9F%D0%BB%D0%B0%D0%BD_%D0%BE%D1%81%D0%B0%D0%B4%D1%8B_%D0%B8_%D0%BF%D0%BE%D0%BA%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%D0%90%D0%B7%D0%BE%D0%B2%D0%B0_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B9_%D0%B0%D1%80%D0%BC%D0%B8%D0%B5%D0%B9_%D0%B2_1695_%D0%B8_1696_%D0%B3%D0%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/e/e6/%D0%9F%D0%BB%D0%B0%D0%BD_%D0%BE%D1%81%D0%B0%D0%B4%D1%8B_%D0%B8_%D0%BF%D0%BE%D0%BA%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%D0%90%D0%B7%D0%BE%D0%B2%D0%B0_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B9_%D0%B0%D1%80%D0%BC%D0%B8%D0%B5%D0%B9_%D0%B2_1695_%D0%B8_1696_%D0%B3%D0%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: (Alexey Afinogenovich Ilyin) ╨Р╨╗╨╡╨║╤Б╨╡╨╣ ╨Р╤Д╨╕╨╜╨╛╨│╨╡╨╜╨╛╨▓╨╕╤З ╨Ш╨╗╤М╨╕╨╜
+date: before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-00-00T00:00:00Z/9
+license: Public domain
+object: ╨Я╨╗╨░╨╜ ╨╛╤Б╨░╨┤╤Л ╨╕ ╨┐╨╛╨║╨╛╤А╨╡╨╜╨╕╤П ╨Р╨╖╨╛╨▓╨░ ╤А╤Г╤Б╤Б╨║╨╛╨╣ ╨░╤А╨╝╨╕╨╡╨╣ ╨▓ 1695 ╨╕ 1696 ╨│╨│
+description: Plan of the siege and conquest of Azov by the Russian army in C.E.1695 &amp; 1696.
+credit: Book: "History of His Majesty's 13th Life Grenadier Regiment for 250 years (C.E.1642-1892)." Part I.
+
+=== File:History of Peter I (Krekshin) - Capture of Azov.jpg
+size: 1653x2419 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/4/4e/History_of_Peter_I_%28Krekshin%29_-_Capture_of_Azov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/4/4e/History_of_Peter_I_%28Krekshin%29_-_Capture_of_Azov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: P.N. Krekshin
+date: 18 th century date QS:P,+1750-00-00T00:00:00Z/7
+license: Public domain
+object: History of Peter I (Krekshin) - Capture of Azov
+description: ╨Т╨╖╤П╤В╨╕╨╡ ╨Р╨╖╨╛╨▓╤Б╨║╨╛╨╣ ╨║╤А╨╡╨┐╨╛╤Б╤В╨╕. ╨Ь╨╕╨╜╨╕╨░╤В╤О╤А╨░ ╨╕╨╖ ╤А╤Г╨║╨╛╨┐╨╕╤Б╨╕ 1-╨╣ ╨┐╨╛╨╗. 18 ╨▓╨╡╨║╨░ "╨Ш╤Б╤В╨╛╤А╨╕╤П ╨Я╨╡╤В╤А╨░ I", ╤Б╨╛╤З. ╨Я. ╨Ъ╤А╨╡╨║╤И╨╕╨╜╨░. ╨б╨╛╨▒╤А╨░╨╜╨╕╨╡ ╨Р. ╨С╨░╤А╤П╤В╨╕╨╜╤Б╨║╨╛╨│╨╛. ╨У╨Ш╨Ь. ╨Т ╨╝╨╕╨╜╨╕╨░╤В╤О╤А╤Г ╨▓╨║╨╗╤О╤З╨╡╨╜╨░ ╤Б╤Ж╨╡╨╜╨░ ╨▓╤Л╨┤╨░╤З╨╕ ╤В╤Г╤А╨║╨░╨╝╨╕ ╨п╤И╨║╨╕ (╨п╨║╨╛╨▓╨░ ╨п╨╜╤Б╨╡╨╜╨░), ╨│╨╛╨╗╨╗╨░╨╜╨┤╤Б╨║╨╛╨│╨╛ ╨╝╨░╤В╤А╨╛╤Б╨░-╤А╨╡╨╜╨╡╨│╨░╤В╨░
+credit: ╨н. ╨и╤Г╨╗╤М╨│╨╕╨╜╨░ - ╨Ф╤А╨╡╨▓╨╜╨╡╤А╤Г╤Б╤Б╨║╨░╤П ╨╝╨╕╨╜╨╕╨░╤В╤О╤А╨░ ╨▓ ╨У╨╛╤Б╤Г╨┤╨░╤А╤Б╤В╨▓╨╡╨╜╨╜╨╛╨╝ ╨Ш╤Б╤В╨╛╤А╨╕╤З╨╡╤Б╨║╨╛╨╝ ╨╝╤Г╨╖╨╡╨╡. ╨Т╤Л╨┐╤Г╤Б╨║ VI. ╨Я.╨Ъ╤А╨╡╨║╤И╨╕╨╜ - ╨Ш╤Б╤В╨╛╤А╨╕╤П ╨Я╨╡╤В╤А╨░ I (1982)
+
+=== File:Capture of Azov.jpg
+size: 5649x3942 | mime: image/jpeg
+thumb: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Capture_of_Azov.jpg/3840px-Capture_of_Azov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+orig: https://upload.wikimedia.org/wikipedia/commons/8/84/Capture_of_Azov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Adriaan Schoonebeek
+date: 1700
+license: Public domain
+object: Capture of Azov
+description: ╨Т╨╖╤П╤В╨╕╨╡ ╨Р╨╖╨╛╨▓╨░. ╨Э╨░ ╤А╨╕╤Б╤Г╨╜╨║╨╡ ╨║╨╛╤А╨░╨▒╨╗╤М ┬л╨Р╨┐╨╛╤Б╤В╨╛╨╗ ╨Я╤С╤В╤А┬╗ ╨╕ ╨│╨░╨╗╨╡╤А╤Л ╨Р╨╖╨╛╨▓╤Б╨║╨╛╨│╨╛ ╤Д╨╗╨╛╤В╨░. 1696 ╨│╨╛╨┤. ╨Ф╨░╨╜╨╜╨╛╨╡ ╨╕╨╖╨╛╨▒╤А╨░╨╢╨╡╨╜╨╕╨╡ ╨▒╤Л╨╗╨╛ ╤А╨░╨╖╨╝╨╡╤Й╨╡╨╜╨╛ ╨▓ ┬л ╨Т╨╛╨╡╨╜╨╜╨╛╨╣ ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╨╕ ┬╗ ╨╕╨╖╨┤╨░╨╜╨╜╨╛╨╣ ╨║╨╜╨╕╨│╨╛╨╕╨╖╨┤╨░╤В╨╡╨╗╤М╤Б╨║╨╕╨╝ ╤В╨╛╨▓╨░╤А╨╕╤Й╨╡╤Б╤В╨▓╨╛╨╝ ╨Ш╨▓╨░╨╜╨░ ╨Ф╨╝╨╕╤В╤А╨╕╨╡╨▓╨╕╤З╨░ ╨б╤Л╤В╨╕╨╜╨░ ( ╨б╨░╨╜╨║╤В-╨Я╨╡╤В╨╡╤А╨▒╤Г╤А╨│ ; 1911тАФ1915 ╨│╨│.) ╨▓ ╤Б╤В╨░╤В╤М╨╡ ┬л ╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В ┬╗.
+credit: http://numizmat.gelos.ru
+
+=== File:╨Ш╨╗╨╗╤О╤Б╤В╤А╨░╤Ж╨╕╤П ╨║ ╤Б╤В╨░╤В╤М╨╡ ┬л╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╡ ╨┐╨╛╤Е╨╛╨┤╤Л ╨Я╨╡╤В╤А╨░ I┬╗. ╨Т╨╛╨╡╨╜╨╜╨░╤П ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╤П ╨б╤Л╤В╨╕╨╜╨░. ╨в╨╛╨╝ 1 (╨б╨Я╨▒., 1911тАФ1915).jpg
+size: 4679x4009 | mime: image/jpeg
+thumb: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%D0%98%D0%BB%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%90%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D0%BE%D1%85%D0%BE%D0%B4%D1%8B_%D0%9F%D0%B5%D1%82%D1%80%D0%B0_I%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0._%D0%A2%D0%BE%D0%BC_1_%28%D0%A1%D0%9F%D0%B1.%2C_1911%E2%80%941915%29.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+orig: https://upload.wikimedia.org/wikipedia/commons/3/3c/%D0%98%D0%BB%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%90%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D0%BE%D1%85%D0%BE%D0%B4%D1%8B_%D0%9F%D0%B5%D1%82%D1%80%D0%B0_I%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0._%D0%A2%D0%BE%D0%BC_1_%28%D0%A1%D0%9F%D0%B1.%2C_1911%E2%80%941915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Adriaan van Schoonebeek
+date: 1699, ╨╜╨╡ ╨┐╨╛╨╖╨┤╨╜╨╡╨╡ 1915 ╨│╨╛╨┤╨░
+license: Public domain
+object: ╨Ш╨╗╨╗╤О╤Б╤В╤А╨░╤Ж╨╕╤П ╨║ ╤Б╤В╨░╤В╤М╨╡ ┬л╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╡ ╨┐╨╛╤Е╨╛╨┤╤Л ╨Я╨╡╤В╤А╨░ I┬╗. ╨Т╨╛╨╡╨╜╨╜╨░╤П ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╤П ╨б╤Л╤В╨╕╨╜╨░. ╨в╨╛╨╝ 1 (╨б╨Я╨▒., 1911тАФ1915)
+description: ╨Ш╨╖╨╛╨▒╤А╨░╨╢╨╡╨╜╨╕╨╡ ╨╕╨╖ ┬л ╨Т╨╛╨╡╨╜╨╜╨╛╨╣ ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╨╕ ┬╗ ╨╕╨╖╨┤╨░╨╜╨╜╨╛╨╣ ╨║╨╜╨╕╨│╨╛╨╕╨╖╨┤╨░╤В╨╡╨╗╤М╤Б╨║╨╕╨╝ ╤В╨╛╨▓╨░╤А╨╕╤Й╨╡╤Б╤В╨▓╨╛╨╝ ╨Ш╨▓╨░╨╜╨░ ╨Ф╨╝╨╕╤В╤А╨╕╨╡╨▓╨╕╤З╨░ ╨б╤Л╤В╨╕╨╜╨░ . ╨б╨░╨╜╨║╤В-╨Я╨╡╤В╨╡╤А╨▒╤Г╤А╨│ ; 1911тАФ1915 ╨│╨│. ╨д╨╛╤В╨╛ ╨║ ╤Б╤В╨░╤В╤М╨╡ ┬л ╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╡ ╨┐╨╛╤Е╨╛╨┤╤Л ╨Я╨╡╤В╤А╨░ I ┬╗.
+credit: ┬л ╨Т╨╛╨╡╨╜╨╜╨░╤П ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╤П ╨Ш. ╨Ф. ╨б╤Л╤В╨╕╨╜╨░ ┬╗. ╨в╨╛╨╝ 1, ╨▓╨║╨╗╨░╨┤╨║╨░ ╨╝╨╡╨╢╨┤╤Г ╤Б╤В╤А. 182тАФ183 ( ╨б╨░╨╜╨║╤В-╨Я╨╡╤В╨╡╤А╨▒╤Г╤А╨│ ; 1911 тАФ 1915 ).
+
+=== File:╨Ш╨╗╨╗╤О╤Б╤В╤А╨░╤Ж╨╕╤П ╨║ ╤Б╤В╨░╤В╤М╨╡ ┬л╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В┬╗ тДЦ 1. ╨Т╨╛╨╡╨╜╨╜╨░╤П ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╤П ╨б╤Л╤В╨╕╨╜╨░. ╨в╨╛╨╝ 1 (╨б╨Я╨▒., 1911тАФ1915).jpg
+size: 1819x1498 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/f/f2/%D0%98%D0%BB%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%90%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D0%BB%D0%BE%D1%82%C2%BB_%E2%84%96_1._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0._%D0%A2%D0%BE%D0%BC_1_%28%D0%A1%D0%9F%D0%B1.%2C_1911%E2%80%941915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/f/f2/%D0%98%D0%BB%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%90%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D0%BB%D0%BE%D1%82%C2%BB_%E2%84%96_1._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0._%D0%A2%D0%BE%D0%BC_1_%28%D0%A1%D0%9F%D0%B1.%2C_1911%E2%80%941915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: ┬л ╨Т╨╛╨╡╨╜╨╜╨░╤П ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╤П ╨Ш. ╨Ф. ╨б╤Л╤В╨╕╨╜╨░ ┬╗. ╨в╨╛╨╝ 1 ( ╨б╨░╨╜╨║╤В-╨Я╨╡╤В╨╡╤А╨▒╤Г╤А╨│ ; 1911 тАФ 1915 ).
+date: ╨╜╨╡ ╨┐╨╛╨╖╨┤╨╜╨╡╨╡ 1915 ╨│╨╛╨┤╨░
+license: Public domain
+object: ╨Ш╨╗╨╗╤О╤Б╤В╤А╨░╤Ж╨╕╤П ╨║ ╤Б╤В╨░╤В╤М╨╡ ┬л╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В┬╗ тДЦ 1. ╨Т╨╛╨╡╨╜╨╜╨░╤П ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╤П ╨б╤Л╤В╨╕╨╜╨░. ╨в╨╛╨╝ 1 (╨б╨Я╨▒., 1911тАФ1915)
+description: ╨Ш╨╖╨╛╨▒╤А╨░╨╢╨╡╨╜╨╕╨╡ ╨╕╨╖ ┬л ╨Т╨╛╨╡╨╜╨╜╨╛╨╣ ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╨╕ ┬╗ ╨╕╨╖╨┤╨░╨╜╨╜╨╛╨╣ ╨║╨╜╨╕╨│╨╛╨╕╨╖╨┤╨░╤В╨╡╨╗╤М╤Б╨║╨╕╨╝ ╤В╨╛╨▓╨░╤А╨╕╤Й╨╡╤Б╤В╨▓╨╛╨╝ ╨Ш╨▓╨░╨╜╨░ ╨Ф╨╝╨╕╤В╤А╨╕╨╡╨▓╨╕╤З╨░ ╨б╤Л╤В╨╕╨╜╨░ . ╨б╨░╨╜╨║╤В-╨Я╨╡╤В╨╡╤А╨▒╤Г╤А╨│ ; 1911тАФ1915 ╨│╨│. ╨д╨╛╤В╨╛ ╨║ ╤Б╤В╨░╤В╤М╨╡ ┬л ╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В ┬╗.
+credit: ┬л ╨Т╨╛╨╡╨╜╨╜╨░╤П ╤Н╨╜╤Ж╨╕╨║╨╗╨╛╨┐╨╡╨┤╨╕╤П ╨Ш. ╨Ф. ╨б╤Л╤В╨╕╨╜╨░ ┬╗. ╨в╨╛╨╝ 1 ( ╨б╨░╨╜╨║╤В-╨Я╨╡╤В╨╡╤А╨▒╤Г╤А╨│ ; 1911 тАФ 1915 ).
+
+=== File:Peter I by Kneller (cropped).jpg
+size: 450x600 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/a/a5/Peter_I_by_Kneller_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/a/a5/Peter_I_by_Kneller_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Godfrey Kneller
+date: Signed and dated 1698
+license: Public domain
+object: Peter I by Kneller (cropped)
+description: Crop of a portrait of Peter the Great (I) by Godfrey Kneller
+credit: www.royalcollection.org.uk/collection/405645/peter-the-great-tsar-of-russia-1672-1725
+
+=== File:Portrait of Franz Lefort.jpg
+size: 1565x1920 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/0/02/Portrait_of_Franz_Lefort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/0/02/Portrait_of_Franz_Lefort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Rudolf Zhukovsky
+date: 1845
+license: Public domain
+object: Portrait of Franz Lefort title QS:P1476,en:"Portrait of Franz Lefort " label QS:Len,"Portrait of Franz Lefort " label QS:Lru,"╨Я╨╛╤А╤В╤А╨╡╤В ╨д. ╨Ы╨╡╤Д╨╛╤А╤В╨░"
+description: 
+credit: Hermitage Museum
+
+=== File:╨Т╨╖╤П╤В╨╕╨╡ ╨║╤А╨╡╨┐╨╛╤Б╤В╨╕ ╨Р╨╖╨╛╨▓ (╨▓ 1696). ╨У╤А╨░╨▓.╨Ь╨╛╨╜╤В╨░╨╗╨╡╨│╤А╨╡, ╨║╨╛╨╜.XVII╨▓. ╨У╨Ш e1t.jpg
+size: 1890x1545 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/7/78/%D0%92%D0%B7%D1%8F%D1%82%D0%B8%D0%B5_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8_%D0%90%D0%B7%D0%BE%D0%B2_%28%D0%B2_1696%29._%D0%93%D1%80%D0%B0%D0%B2.%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%BB%D0%B5%D0%B3%D1%80%D0%B5%2C_%D0%BA%D0%BE%D0%BD.XVII%D0%B2._%D0%93%D0%98_e1t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/7/78/%D0%92%D0%B7%D1%8F%D1%82%D0%B8%D0%B5_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8_%D0%90%D0%B7%D0%BE%D0%B2_%28%D0%B2_1696%29._%D0%93%D1%80%D0%B0%D0%B2.%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%BB%D0%B5%D0%B3%D1%80%D0%B5%2C_%D0%BA%D0%BE%D0%BD.XVII%D0%B2._%D0%93%D0%98_e1t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: ╨Ь╨╛╨╜╤В╨░╨╗╨╡╨│╤А╨╡
+date: 1700
+license: Public domain
+object: ╨Т╨╖╤П╤В╨╕╨╡ ╨║╤А╨╡╨┐╨╛╤Б╤В╨╕ ╨Р╨╖╨╛╨▓ (╨▓ 1696). ╨У╤А╨░╨▓.╨Ь╨╛╨╜╤В╨░╨╗╨╡╨│╤А╨╡, ╨║╨╛╨╜.XVII╨▓. ╨У╨Ш e1t
+description: The capture of the fortress of Azov in 1696 by Peter I. Montalegre engraving of the late 17th century.
+credit: https://catalog.shm.ru/entity/OBJECT/2224422
+
+=== File:╨У╤А╨░╨▓╤О╤А╨░ ╨Р╨┤╤А╨╕╨░╨╜╨░ ╨и╤Е╨╛╨╜╨╡╨▒╨╡╨║╨░ ┬л╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В ╨┐╨╛╨┤ ╨Р╨╖╨╛╨▓╨╛╨╝┬╗ ╨▓ 1686╨│ (1700╨│) big.jpg
+size: 1684x1036 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/a/a7/%D0%93%D1%80%D0%B0%D0%B2%D1%8E%D1%80%D0%B0_%D0%90%D0%B4%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%A8%D1%85%D0%BE%D0%BD%D0%B5%D0%B1%D0%B5%D0%BA%D0%B0_%C2%AB%D0%90%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D0%BB%D0%BE%D1%82_%D0%BF%D0%BE%D0%B4_%D0%90%D0%B7%D0%BE%D0%B2%D0%BE%D0%BC%C2%BB_%D0%B2_1686%D0%B3_%281700%D0%B3%29_big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/a/a7/%D0%93%D1%80%D0%B0%D0%B2%D1%8E%D1%80%D0%B0_%D0%90%D0%B4%D1%80%D0%B8%D0%B0%D0%BD%D0%B0_%D0%A8%D1%85%D0%BE%D0%BD%D0%B5%D0%B1%D0%B5%D0%BA%D0%B0_%C2%AB%D0%90%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D0%BB%D0%BE%D1%82_%D0%BF%D0%BE%D0%B4_%D0%90%D0%B7%D0%BE%D0%B2%D0%BE%D0%BC%C2%BB_%D0%B2_1686%D0%B3_%281700%D0%B3%29_big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: ╨Р╨┤╤А╨╕╨░╨╜ ╨и╨║╨╛╨╜╨╡╨▒╨╡╨║
+date: 1700
+license: Public domain
+object: ╨У╤А╨░╨▓╤О╤А╨░ ╨Р╨┤╤А╨╕╨░╨╜╨░ ╨и╤Е╨╛╨╜╨╡╨▒╨╡╨║╨░ ┬л╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В ╨┐╨╛╨┤ ╨Р╨╖╨╛╨▓╨╛╨╝┬╗ ╨▓ 1686╨│ (1700╨│) big
+description: ┬л╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╤Д╨╗╨╛╤В ╨┐╨╛╨┤ ╨Р╨╖╨╛╨▓╨╛╨╝┬╗ ╨▓ 1686. ╨У╤А╨░╨▓╤О╤А╨░ ╨Р╨┤╤А╨╕╨░╨╜╨░ ╨и╨║╨╛╨╜╨╡╨▒╨╡╨║╨░, 1700 ╨│.
+credit: https://st-nk.livejournal.com/1109.html https://warspot.ru/3555-vzyatie-azova
+
+=== File:Bishop Mitrophan of Voronezh donating to Peter I for the Azov fleet construction on 1696.jpg
+size: 528x700 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/3/33/Bishop_Mitrophan_of_Voronezh_donating_to_Peter_I_for_the_Azov_fleet_construction_on_1696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/3/33/Bishop_Mitrophan_of_Voronezh_donating_to_Peter_I_for_the_Azov_fleet_construction_on_1696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: ╨Ь╨╕╤Е╨░╨╕╨╗ ╨Ш╨▓╨░╨╜╨╛╨▓╨╕╤З ╨в╨╡╤А╨╡╨▒╨╡╨╜╤С╨▓
+date: 1857
+license: Public domain
+object: Bishop Mitrophan of Voronezh donating to Peter I for the Azov fleet construction on 1696
+description: Bishop Mitrophan of Voronezh donating to Peter I for the Azov fleet construction on 1696
+credit: https://www.meisterdrucke.com/kunstwerke/500px/Mikhail_Ivanovich_Terebenev_-_Bishop_Mitrophan_of_Voronezh_donating_to_Peter_I_for_the_Azov_fleet_construction_-_(MeisterDrucke-705478).jpg
+
+=== File:A map of Ukraine by Mengden and Brius, 1696.jpg
+size: 3285x4815 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/7/74/A_map_of_Ukraine_by_Mengden_and_Brius%2C_1696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/7/74/A_map_of_Ukraine_by_Mengden_and_Brius%2C_1696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: ╨С╨а╨о╨б ╨п╨║. ╨Т╨╕╨╗╨╕╨╝╨╛╨▓╨╕╤З (1660тАФ1735) тАФ ╨│╨╛╤Б. ╨┤╨╡╤П╤В╨╡╨╗╤М, ╤Г╤З╨╡╨╜╤Л╨╣, ╨│╤А╨░╤Д (1721), ╨│╨╡╨╜.-╤Д╨╡╨╗╤М╨┤╨╝╨░╤А╤И╨░╨╗ (1726).
+date: 1696
+license: Public domain
+object: A map of Ukraine by Mengden and Brius, 1696
+description: ╨Р╨╖╨╛╨▓╤Б╨║╨╕╨╣ ╨┐╨╛╤Е╨╛╨┤ 1696 ╨Ъ╨░╤А╤В╨░ ╤З╨░╤Б╤В╨╕ ╤В╨╡╤А╤А╨╕╤В╨╛╤А╨╕╨╕ ╨а╨╛╤Б╤Б╨╕╨╕ ╤Б╨╛╤Б╤В╨░╨▓╨╗╨╡╨╜╨░ ╨┐╨╛╤Б╨╗╨╡ ╨Р╨╖╨╛╨▓╤Б╨║╨╛╨│╨╛ ╨┐╨╛╤Е╨╛╨┤╨░ 1696╨│ .
+credit: http://www.old-rus-maps.edu.mhost.ru/1/1.htm https://papacoma.narod.ru/maps/maps-images2/map_bruce_mengden_b.jpg
+
+!! NO IMAGE: Scripts/candidates.json
+
+=== File:Voronezhold.jpg
+size: 1600x1058 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/0/06/Voronezhold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/0/06/Voronezhold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: The original uploader was Ghirlandajo at English Wikipedia .
+date: 5 May 2006 (original upload date)
+license: Public domain
+object: Voronezhold
+description: View of en:Voronezh at the turn of the en:18th century .
+credit: Transferred from en.wikipedia to Commons by Insider .
+
+=== File:Azov Alexeyevsky Gate 2.JPG
+size: 4320x3240 | mime: image/jpeg
+thumb: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Azov_Alexeyevsky_Gate_2.JPG/3840px-Azov_Alexeyevsky_Gate_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+orig: https://upload.wikimedia.org/wikipedia/commons/8/86/Azov_Alexeyevsky_Gate_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Traveller2013
+date: 2013-01-16 14:51:09
+license: CC BY-SA 3.0
+object: Azov Alexeyevsky Gate 2
+description: Alexeyevsky Gate and earthen shaft of the Azov Fortress
+credit: Own work
+
+=== File:The shaft of the Azov fortress 1.JPG
+size: 4320x3240 | mime: image/jpeg
+thumb: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/The_shaft_of_the_Azov_fortress_1.JPG/3840px-The_shaft_of_the_Azov_fortress_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+orig: https://upload.wikimedia.org/wikipedia/commons/0/0d/The_shaft_of_the_Azov_fortress_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Traveller2013
+date: 2013-01-16 15:03:33
+license: CC BY-SA 3.0
+object: The shaft of the Azov fortress 1
+description: Earthen shaft of the Azov Fortress (1697 year)
+credit: Own work
+
+=== File:Azov Fortress wall (1).jpg
+size: 5312x2988 | mime: image/jpeg
+thumb: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Azov_Fortress_wall_%281%29.jpg/3840px-Azov_Fortress_wall_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+orig: https://upload.wikimedia.org/wikipedia/commons/4/4c/Azov_Fortress_wall_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Altes
+date: 2017-06-15 11:52:23
+license: CC BY-SA 4.0
+object: Azov Fortress wall (1)
+description: Azov fortress wall.
+credit: Own work
+
+=== File:Azov Fortress.jpg
+size: 3072x2304 | mime: image/jpeg
+thumb: https://upload.wikimedia.org/wikipedia/commons/f/f8/Azov_Fortress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+orig: https://upload.wikimedia.org/wikipedia/commons/f/f8/Azov_Fortress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+artist: Ymblanter
+date: 2007-07-05 11:33:13
+license: CC BY-SA 4.0
+object: Azov Fortress
+description: Remparts of the Azov Fortress, from the east
+credit: Own work
